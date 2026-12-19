@@ -39,7 +39,7 @@ Your pull request will then be reviewed and if everything looks good it will be 
 
 # 2. Create your own video streaming application
 
-The goal of this task is to build your own video streaming application using the open web services available in [Eyevinn Open Source Cloud](https://www.osaas.io). Login to Eyevinn OSC using your Eyevinn email address and choose the "Eyevinn Lab Account" tenant. If that selection is not visible on the list of available tenants reach out to Jonas Birmé.
+The goal of this task is to build your own video streaming application using the open web services available in [Eyevinn Open Source Cloud](https://www.liivo.ai/). Login to Eyevinn OSC using your Eyevinn email address and choose the "Eyevinn Lab Account" tenant. If that selection is not visible on the list of available tenants reach out to Jonas Birmé.
 
 Mentor for this section is Jonas Birmé.
 
